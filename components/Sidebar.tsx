@@ -8,6 +8,7 @@ import {
   CalendarDays,
   BarChart3,
   Search,
+  ScrollText,
   Settings,
   Zap,
 } from "lucide-react";
@@ -19,6 +20,7 @@ const nav = [
   { href: "/calendar", icon: CalendarDays, label: "Scheduler" },
   { href: "/analytics", icon: BarChart3, label: "Analytics" },
   { href: "/monitor", icon: Search, label: "Monitor" },
+  { href: "/letter", icon: ScrollText, label: "Letter" },
 ];
 
 export default function Sidebar() {
